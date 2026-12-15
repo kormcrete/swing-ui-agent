@@ -108,7 +108,7 @@ Surveyed at: 1be3fe5 (2026-10-22)
 | Open a new order (File ▸ New order, Ctrl/Cmd+N, toolbar New order) | act | `openNewOrder` |
 | Open a new order for a recent customer (toolbar ▾, a customer) | act | `openNewOrder` |
 | Close the selected tab (File ▸ Close tab) | act | to write: `menu {"path":["File","Close tab"]}` |
-| Switch the theme (View ▸ Theme ▸ Light, Dark, Lagoon) | act | to write: `menu {"path":["View","Theme","<theme>"]}` |
+| Switch the theme (View ▸ Theme ▸ Light, Dark) | act | to write: `menu {"path":["View","Theme","<theme>"]}` |
 | The splash while the app starts | check | Gap: not a tester's concern |
 
 ## Orders list

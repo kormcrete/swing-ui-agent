@@ -76,12 +76,10 @@ mvn -B -Pui -Dswingui.agents="127.0.0.1:$PORT" "$@" failsafe:integration-test fa
 
 ## 2. The job
 
-<!-- snippet: .github/workflows/build.yml#L35-L65 -->
+<!-- snippet: .github/workflows/build.yml#L29-L57 -->
 ```yaml
 - name: Install swing-ui-agent
   run: mvn -B -f swing-ui-agent/pom.xml install -DskipTests
-- name: Install the Lagoon theme
-  run: mvn -B -f lagoon-theme/pom.xml install -DskipTests
 - name: Build and install the Order Desk plugin (its domain steps; the app's UI tests use it)
   run: mvn -B -f order-desk-plugin/pom.xml install
 - name: Build and test
