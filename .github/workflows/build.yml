@@ -16,7 +16,7 @@ jobs:
   macos:
     name: macOS / Java ${{ matrix.java }}
     # The build JDK is x86_64 (under Rosetta on arm64 runners); the test JVM is native arm64 from 11 on.
-    runs-on: macos-14
+    runs-on: macos-15
     strategy:
       fail-fast: false
       matrix:
